@@ -1,0 +1,6 @@
+model,hit_rate,gini,top_decile_lift,lift_top16,churners_in_top16
+Logit (full),0.8922,0.7368,4.6129,3.66,0.5487
+Logit (stepwise AIC),0.8927,0.7372,4.6341,3.6534,0.5477
+CART,0.8804,0.7087,4.3266,3.5274,0.5288
+Random forest,0.8903,0.7437,4.6023,3.6865,0.5527
+Boosting,0.8938,0.7569,4.7402,3.7992,0.5696
