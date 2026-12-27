@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 448" width="760" height="448" role="img" aria-label="Bar chart: churn is about 13% during the welcome discount, 46% and 43% in the first two months after it ends, and below 9% afterwards." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<title>Bar chart: churn is about 13% during the welcome discount, 46% and 43% in the first two months after it ends, and below 9% afterwards.</title>
+<rect x="1" y="1" width="758" height="446" rx="14" fill="#ffffff" stroke="#d1d9e0" stroke-width="2"/>
+<text x="30" y="60" font-size="33" fill="#191919" font-weight="600">Churn peaks right after the discount ends</text>
+<text x="30" y="96" font-size="22" fill="#59636e">Customers who cancel, by months since the welcome discount ended</text>
+<line x1="92" y1="390" x2="730" y2="390" stroke="#c2c2c2" stroke-width="1.5"/>
+<text x="80" y="397" font-size="21" fill="#59636e" text-anchor="end">0%</text>
+<line x1="92" y1="292.4" x2="730" y2="292.4" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="299.4" font-size="21" fill="#59636e" text-anchor="end">20%</text>
+<line x1="92" y1="194.8" x2="730" y2="194.8" stroke="#e7e7e7" stroke-width="1"/>
+<text x="80" y="201.8" font-size="21" fill="#59636e" text-anchor="end">40%</text>
+<path d="M99.9375 390V332.997q0 -5 5 -5H118.938q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="111.938" y="418" font-size="21" fill="#59636e" text-anchor="middle">≤−3</text>
+<path d="M139.812 390V326.306q0 -5 5 -5H158.812q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M179.688 390V328.293q0 -5 5 -5H198.688q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M219.562 390V329.021q0 -5 5 -5H238.562q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="231.562" y="418" font-size="21" fill="#59636e" text-anchor="middle">0</text>
+<path d="M259.438 390V170.773q0 -5 5 -5H278.438q5 0 5 5V390z" fill="#257de0"/>
+<text x="271.438" y="418" font-size="21" fill="#59636e" text-anchor="middle">1</text>
+<path d="M299.312 390V187.467q0 -5 5 -5H318.312q5 0 5 5V390z" fill="#257de0"/>
+<text x="311.312" y="418" font-size="21" fill="#59636e" text-anchor="middle">2</text>
+<path d="M339.188 390V352.423q0 -5 5 -5H358.188q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M379.062 390V359.048q0 -5 5 -5H398.062q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="391.062" y="418" font-size="21" fill="#59636e" text-anchor="middle">4</text>
+<path d="M418.938 390V361.017q0 -5 5 -5H437.938q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M458.812 390V369.877q0 -5 5 -5H477.812q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="470.812" y="418" font-size="21" fill="#59636e" text-anchor="middle">6</text>
+<path d="M498.688 390V364.002q0 -5 5 -5H517.688q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M538.562 390V369.368q0 -5 5 -5H557.562q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="550.562" y="418" font-size="21" fill="#59636e" text-anchor="middle">8</text>
+<path d="M578.438 390V365.966q0 -5 5 -5H597.438q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M618.312 390V369.38q0 -5 5 -5H637.312q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="630.312" y="418" font-size="21" fill="#59636e" text-anchor="middle">10</text>
+<path d="M658.188 390V371.411q0 -5 5 -5H677.188q5 0 5 5V390z" fill="#c3cad3"/>
+<path d="M698.062 390V377.934q0 -5 5 -5H717.062q5 0 5 5V390z" fill="#c3cad3"/>
+<text x="710.062" y="418" font-size="21" fill="#59636e" text-anchor="middle">12+</text>
+<line x1="251.5" y1="140" x2="251.5" y2="390" stroke="#59636e" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="239.5" y="158" font-size="21" fill="#59636e" text-anchor="end">still on discount</text>
+<text x="345.25" y="185.773" font-size="23" fill="#191919" font-weight="600">46% in the first month</text>
+<text x="345.25" y="215.773" font-size="23" fill="#191919" font-weight="600">43% in the second</text>
+</svg>

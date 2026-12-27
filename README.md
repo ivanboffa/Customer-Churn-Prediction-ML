@@ -2,6 +2,13 @@
 
 Churn prediction and retention targeting for a meal-kit subscription service, written in Python. Group project for the course Data Science Methods (MSc Marketing Analytics & Data Science, University of Groningen, 2026).
 
+**Result:** send 643 retention offers instead of the 800 budgeted, for an expected profit of about €11,400.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/key-result-dark.svg">
+  <img src="figures/key-result-light.svg" width="640" alt="Bar chart: churn is about 13% during the welcome discount, 46% and 43% in the first two months after it ends, and below 9% afterwards.">
+</picture>
+
 ## Problem
 
 Plenzo, a meal-kit subscription company, loses on average 15.7% of its customers each month. The retention team can send up to 800 free boxes (€30 each) to customers at risk of leaving, and roughly one in three of them stays after receiving one. The task was to estimate, for each of the 5,000 customers active on 1 March 2026, the probability that they cancel in March, and to decide how many boxes to send.
@@ -54,7 +61,7 @@ We also recommended keeping a random control group of at-risk customers who do n
 plenzo_analysis.py   full analysis: cleaning, features, models, validation, profit, predictions
 requirements.txt     package versions used
 data/                training data and test features
-figures/             lift curves, profit curve, variable importance, decision tree, model comparison
+figures/             key chart, lift curves, profit curve, variable importance, decision tree, model comparison
 outputs/             predictions: customer_id, churn_probability, send_offer
 docs/                presentation slides and written report
 ```
